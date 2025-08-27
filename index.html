@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Sites - Professional Website Development & Hosting</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+       
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+       
+        .gradient-bg {
+            background: linear-gradient(135deg, #3E8440 0%, #BADD7F 100%);
+        }
+       
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+       
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+       
+        .pricing-card {
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+       
+        .pricing-card:hover {
+            border-color: #3E8440;
+            transform: scale(1.02);
+        }
+       
+        .feature-check {
+            color: #3E8440;
+        }
+       
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+       
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+       
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+       
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+       
+        .nav-link:hover {
+            color: #3E8440;
+        }
+       
+        .btn-primary {
+            background-color: #3E8440;
+            color: white;
+            transition: all 0.3s ease;
+        }
+       
+        .btn-primary:hover {
+            background-color: #2d5f2f;
+        }
+       
+        .btn-secondary {
+            background-color: #EFACA5;
+            color: #3E8440;
+            transition: all 0.3s ease;
+        }
+       
+        .btn-secondary:hover {
+            background-color: #e89b93;
+        }
+       
+        .focus-ring:focus {
+            ring-color: #3E8440;
+            border-color: #3E8440;
+        }
+       
+        .carousel-indicator.active {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-gray-800">
+                        <span style="color: #3E8440;">Nova</span> Sites
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#services" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Services</a>
+                        <a href="#portfolio" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Portfolio</a>
+                        <a href="#pricing" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Pricing</a>
+                        <a href="#maintenance" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Maintenance</a>
+                        <a href="#contact" class="nav-link text-gray-700 px-3 py-2 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 focus:outline-none" style="color: #3E8440;">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+       
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Home</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Portfolio</a>
+                <a href="#pricing" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Pricing</a>
+                <a href="#maintenance" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Maintenance</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700" style="color: #3E8440;">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center animate-fade-in">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    Professional Websites for <span style="color: #F7EFDA;">Every Business</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-200 max-w-3xl mx-auto">
+                    From startups to enterprises, we create stunning, responsive websites that drive results. Complete with hosting, maintenance, and ongoing support.
+                </p>
+                <div class="space-x-4">
+                    <a href="#pricing" class="px-8 py-3 rounded-lg font-semibold transition duration-300 inline-block" style="background-color: #F7EFDA; color: #3E8440;">
+                        View Pricing
+                    </a>
+                    <a href="#contact" class="border-2 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 inline-block" style="border-color: #F7EFDA;" onmouseover="this.style.backgroundColor='#F7EFDA'; this.style.color='#3E8440';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='white';">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="services" class="py-20" style="background-color: #F7EFDA;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Complete web solutions for businesses of all sizes
+                </p>
+            </div>
+           
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #EFACA5;">
+                        <svg class="w-8 h-8" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Website Development</h3>
+                    <p class="text-gray-600">Custom websites tailored to your business needs</p>
+                </div>
+               
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #BADD7F;">
+                        <svg class="w-8 h-8" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Web Hosting</h3>
+                    <p class="text-gray-600">Reliable hosting with 99.9% uptime guarantee</p>
+                </div>
+               
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #F7EFDA;">
+                        <svg class="w-8 h-8" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">SEO Optimization</h3>
+                    <p class="text-gray-600">Get found online with our SEO services</p>
+                </div>
+               
+                <div class="bg-white p-6 rounded-xl shadow-lg card-hover text-center">
+                    <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4" style="background-color: #EFACA5;">
+                        <svg class="w-8 h-8" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 109.75 9.75A9.75 9.75 0 0012 2.25z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Ongoing Support</h3>
+                    <p class="text-gray-600">24/7 maintenance and support packages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Portfolio</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Take a look at some of the beautiful websites we've created for our clients
+                </p>
+            </div>
+           
+            <!-- Portfolio Carousel -->
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Carousel Container -->
+                <div class="overflow-hidden rounded-xl">
+                    <div id="portfolio-carousel" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Portfolio Item 1 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden mx-4">
+                                <div class="h-64 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                                    <div class="text-white text-center">
+                                        <svg class="w-20 h-20 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                                        </svg>
+                                        <p class="text-lg font-semibold">Restaurant Website</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Bella Vista Restaurant</h3>
+                                    <p class="text-gray-600 mb-6 text-lg">Modern restaurant website with online menu and reservation system. Features elegant design, mobile-friendly layout, and integrated booking functionality.</p>
+                                    <div class="flex flex-wrap gap-3 mb-6">
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #BADD7F; color: #3E8440;">Responsive Design</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #EFACA5; color: #3E8440;">SEO Optimized</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #F7EFDA; color: #3E8440;">Online Reservations</span>
+                                    </div>
+                                    <button class="btn-primary px-6 py-3 rounded-lg font-semibold transition duration-300">
+                                        View Project Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <!-- Portfolio Item 2 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden mx-4">
+                                <div class="h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                                    <div class="text-white text-center">
+                                        <svg class="w-20 h-20 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                                        </svg>
+                                        <p class="text-lg font-semibold">E-commerce Store</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Urban Fashion Store</h3>
+                                    <p class="text-gray-600 mb-6 text-lg">Complete online clothing store with payment gateway integration. Includes product catalog, shopping cart, secure checkout, and inventory management.</p>
+                                    <div class="flex flex-wrap gap-3 mb-6">
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #BADD7F; color: #3E8440;">E-commerce Platform</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #F7EFDA; color: #3E8440;">Payment Gateway</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #EFACA5; color: #3E8440;">Mobile Shopping</span>
+                                    </div>
+                                    <button class="btn-primary px-6 py-3 rounded-lg font-semibold transition duration-300">
+                                        View Project Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <!-- Portfolio Item 3 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-white rounded-xl shadow-lg overflow-hidden mx-4">
+                                <div class="h-64 bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center">
+                                    <div class="text-white text-center">
+                                        <svg class="w-20 h-20 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                                        </svg>
+                                        <p class="text-lg font-semibold">Coffee Shop</p>
+                                    </div>
+                                </div>
+                                <div class="p-8">
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Sunrise Coffee Co.</h3>
+                                    <p class="text-gray-600 mb-6 text-lg">Cozy coffee shop website with online ordering system and loyalty program. Features menu showcase, location finder, and integrated social media feeds for community engagement.</p>
+                                    <div class="flex flex-wrap gap-3 mb-6">
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #F7EFDA; color: #3E8440;">Online Ordering</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #BADD7F; color: #3E8440;">Loyalty Program</span>
+                                        <span class="px-4 py-2 text-sm rounded-full font-semibold" style="background-color: #EFACA5; color: #3E8440;">Social Integration</span>
+                                    </div>
+                                    <button class="btn-primary px-6 py-3 rounded-lg font-semibold transition duration-300">
+                                        View Project Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+                <!-- Carousel Navigation -->
+                <button id="prev-btn" class="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-4 bg-white rounded-full p-3 shadow-lg hover:shadow-xl transition-all duration-300" style="color: #3E8440;">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+               
+                <button id="next-btn" class="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-4 bg-white rounded-full p-3 shadow-lg hover:shadow-xl transition-all duration-300" style="color: #3E8440;">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+               
+                <!-- Carousel Indicators -->
+                <div class="flex justify-center mt-8 space-x-3">
+                    <button class="carousel-indicator w-3 h-3 rounded-full transition-all duration-300 active" style="background-color: #3E8440;" data-slide="0"></button>
+                    <button class="carousel-indicator w-3 h-3 rounded-full transition-all duration-300" style="background-color: #BADD7F;" data-slide="1"></button>
+                    <button class="carousel-indicator w-3 h-3 rounded-full transition-all duration-300" style="background-color: #BADD7F;" data-slide="2"></button>
+                </div>
+            </div>
+           
+            <!-- Call to Action -->
+            <div class="text-center mt-16">
+                <h3 class="text-2xl font-bold text-gray-800 mb-4">Ready to Join Our Success Stories?</h3>
+                <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+                    Let us create a stunning website that represents your business perfectly and helps you achieve your goals.
+                </p>
+                <a href="#contact" class="btn-primary px-8 py-3 rounded-lg font-semibold transition duration-300 inline-block">
+                    Start Your Project
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Website Packages</h2>
+                <p class="text-xl text-gray-600">Choose the perfect package for your business</p>
+            </div>
+           
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Starter Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8 relative">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Starter Website</h3>
+                        <div class="text-3xl font-bold mb-4" style="color: #3E8440;">R 2,500 - R 3,000</div>
+                        <p class="text-gray-600 mb-6">Perfect for small businesses getting started online</p>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            1-3 Pages (Home, About, Contact)
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Mobile Friendly Design
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Contact Form
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Domain & Hosting Included
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-primary py-3 rounded-lg font-semibold transition duration-300">
+                        Get Started
+                    </button>
+                </div>
+               
+                <!-- Business Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8 relative border-2" style="border-color: #EFACA5;">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="px-4 py-1 rounded-full text-sm font-semibold text-white" style="background-color: #EFACA5;">Popular</span>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Business Website</h3>
+                        <div class="text-3xl font-bold mb-4" style="color: #3E8440;">R 5,000 - R 6,500</div>
+                        <p class="text-gray-600 mb-6">Ideal for growing businesses</p>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            4-6 Pages (Home, About, Services, Portfolio, Contact)
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Basic SEO Setup
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Modern Responsive Layout
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Social Media Integration
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-secondary py-3 rounded-lg font-semibold transition duration-300">
+                        Get Started
+                    </button>
+                </div>
+               
+                <!-- Pro Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8 relative">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Pro Website</h3>
+                        <div class="text-3xl font-bold mb-4" style="color: #3E8440;">R 9,000 - R 12,000</div>
+                        <p class="text-gray-600 mb-6">For established businesses wanting more</p>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            7-10 Pages
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Multiple Service Pages
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Portfolio & Blog
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Advanced SEO & Analytics
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Fully Optimized
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-primary py-3 rounded-lg font-semibold transition duration-300">
+                        Get Started
+                    </button>
+                </div>
+               
+                <!-- E-commerce Package -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8 relative">
+                    <div class="text-center">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">E-commerce</h3>
+                        <div class="text-3xl font-bold mb-4" style="color: #3E8440;">R 15,000 - R 18,000</div>
+                        <p class="text-gray-600 mb-6">Complete online store solution</p>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Online Shop & Catalogue
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Cart & Checkout
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Payment Gateway
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Mobile Friendly Store
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-primary py-3 rounded-lg font-semibold transition duration-300">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+           
+            <!-- Add-ons -->
+            <div class="mt-16 rounded-xl p-8" style="background-color: #F7EFDA;">
+                <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">Add-On Services</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="text-xl font-semibold text-gray-800 mb-2">Extra Pages</div>
+                        <div class="text-2xl font-bold mb-2" style="color: #3E8440;">R 400 - R 600</div>
+                        <p class="text-gray-600">Per additional page</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-xl font-semibold text-gray-800 mb-2">Branding Kits</div>
+                        <div class="text-2xl font-bold mb-2" style="color: #3E8440;">R 1,500</div>
+                        <p class="text-gray-600">Logo & brand identity</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-xl font-semibold text-gray-800 mb-2">SEO Boost</div>
+                        <div class="text-2xl font-bold mb-2" style="color: #3E8440;">R 1,500 - R 2,000</div>
+                        <p class="text-gray-600">Advanced SEO optimization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maintenance Packages -->
+    <section id="maintenance" class="py-20" style="background-color: #F7EFDA;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Maintenance Packages</h2>
+                <p class="text-xl text-gray-600">Keep your website running smoothly with our care packages</p>
+            </div>
+           
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Starter Care -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Starter Care</h3>
+                        <div class="text-3xl font-bold mb-2" style="color: #3E8440;">R 500</div>
+                        <div class="text-gray-600">per month</div>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Monthly Plugin & Theme Updates
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Weekly Backups
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Security Monitoring
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            30 Minutes Content Updates
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-primary py-3 rounded-lg font-semibold transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+               
+                <!-- Growth Care -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8 border-2 relative" style="border-color: #EFACA5;">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="px-4 py-1 rounded-full text-sm font-semibold text-white" style="background-color: #EFACA5;">Recommended</span>
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Growth Care</h3>
+                        <div class="text-3xl font-bold mb-2" style="color: #3E8440;">R 1,500</div>
+                        <div class="text-gray-600">per month</div>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Everything in Starter Care
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            2 Hours Content Updates
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Speed Optimization
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Basic SEO
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Monthly Performance Report
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Priority Support (24hrs)
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-secondary py-3 rounded-lg font-semibold transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+               
+                <!-- Premium Care -->
+                <div class="pricing-card bg-white rounded-xl shadow-lg p-8">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Premium Care</h3>
+                        <div class="text-3xl font-bold mb-2" style="color: #3E8440;">R 3,000</div>
+                        <div class="text-gray-600">per month</div>
+                    </div>
+                   
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Everything in Growth Care
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Unlimited Content Updates
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Same Day Support
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Advanced SEO
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Analytics & Traffic Reports
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 feature-check mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            Social Media Integration
+                        </li>
+                    </ul>
+                   
+                    <button class="w-full btn-primary py-3 rounded-lg font-semibold transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Ready to Get Started?</h2>
+                <p class="text-xl text-gray-600">Let's discuss your project and bring your vision to life</p>
+            </div>
+           
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Get in Touch</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 mr-4" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <span class="text-gray-700">info.novasites@gmail.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-6 h-6 mr-4" style="color: #3E8440;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span class="text-gray-700">Pietermaritzburg, South Africa</span>
+                        </div>
+                    </div>
+                   
+                    <div class="mt-8">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-4">Why Choose Nova Sites?</h4>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2" style="color: #3E8440;" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                Professional, modern designs
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2" style="color: #3E8440;" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                Fast turnaround times
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2" style="color: #3E8440;" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                Ongoing support & maintenance
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-4 h-4 mr-2" style="color: #3E8440;" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                Competitive pricing
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+               
+                <div>
+                    <form class="space-y-6" id="contact-form">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent focus-ring">
+                        </div>
+                       
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent focus-ring">
+                        </div>
+                       
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent focus-ring">
+                        </div>
+                       
+                        <div>
+                            <label for="package" class="block text-sm font-medium text-gray-700 mb-2">Interested Package</label>
+                            <select id="package" name="package" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent focus-ring">
+                                <option value="">Select a package</option>
+                                <option value="starter">Starter Website (R 2,500 - R 3,000)</option>
+                                <option value="business">Business Website (R 5,000 - R 6,500)</option>
+                                <option value="pro">Pro Website (R 9,000 - R 12,000)</option>
+                                <option value="ecommerce">E-commerce (R 15,000 - R 18,000)</option>
+                                <option value="maintenance">Maintenance Package</option>
+                                <option value="other">Other / Custom</option>
+                            </select>
+                        </div>
+                       
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Project Details</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent focus-ring" placeholder="Tell us about your project requirements..."></textarea>
+                        </div>
+                       
+                        <button type="submit" class="w-full btn-primary py-3 px-6 rounded-lg font-semibold transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white py-12" style="background-color: #3E8440;">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">
+                        <span style="color: #BADD7F;">Nova</span> Sites
+                    </div>
+                    <p class="text-gray-200 mb-4">
+                        Professional website development and hosting solutions for businesses of all sizes.
+                    </p>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">Website Development</a></li>
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">E-commerce Solutions</a></li>
+                        <li><a href="#maintenance" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">Website Maintenance</a></li>
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">SEO Services</a></li>
+                    </ul>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Packages</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">Starter Website</a></li>
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">Business Website</a></li>
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">Pro Website</a></li>
+                        <li><a href="#pricing" class="transition duration-300" style="color: #F7EFDA;" onmouseover="this.style.color='#BADD7F'" onmouseout="this.style.color='#F7EFDA'">E-commerce Store</a></li>
+                    </ul>
+                </div>
+               
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2" style="color: #F7EFDA;">
+                        <li>info.novasites@gmail.com</li>
+                        <li>Pietermaritzburg, South Africa</li>
+                    </ul>
+                </div>
+            </div>
+           
+            <div class="border-t mt-8 pt-8 text-center" style="border-color: #BADD7F; color: #F7EFDA;">
+                <p>&copy; 2024 Nova Sites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+       
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+       
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+       
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+           
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+           
+            // Show success message (in a real application, you would send this to a server)
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+           
+            // Reset form
+            this.reset();
+        });
+       
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                navbar.classList.add('shadow-xl');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+       
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+       
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+       
+        // Observe all pricing cards and service cards
+        document.querySelectorAll('.pricing-card, .card-hover').forEach(card => {
+            observer.observe(card);
+        });
+       
+        // Portfolio Carousel Functionality
+        let currentSlide = 0;
+        const totalSlides = 3;
+        const carousel = document.getElementById('portfolio-carousel');
+        const indicators = document.querySelectorAll('.carousel-indicator');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+       
+        function updateCarousel() {
+            const translateX = -currentSlide * 100;
+            carousel.style.transform = `translateX(${translateX}%)`;
+           
+            // Update indicators
+            indicators.forEach((indicator, index) => {
+                if (index === currentSlide) {
+                    indicator.style.backgroundColor = '#3E8440';
+                    indicator.classList.add('active');
+                } else {
+                    indicator.style.backgroundColor = '#BADD7F';
+                    indicator.classList.remove('active');
+                }
+            });
+        }
+       
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+        }
+       
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+        }
+       
+        // Event listeners
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+       
+        // Indicator clicks
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                updateCarousel();
+            });
+        });
+       
+        // Auto-play carousel (optional)
+        setInterval(nextSlide, 5000);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9729f2b03727b280',t:'MTc1NTc3NzM5NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
